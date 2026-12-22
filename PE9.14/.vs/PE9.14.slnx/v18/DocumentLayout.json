@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio 2022\\Projects\\PE9.14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A212216-829A-4542-83AF-A1E68ADEC266}|PE9.14\\PE9.14.vcxproj|D:\\Visual Studio 2022\\Projects\\PE9.14\\PE9.14\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8A212216-829A-4542-83AF-A1E68ADEC266}|PE9.14\\PE9.14.vcxproj|solutionrelative:PE9.14\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "D:\\Visual Studio 2022\\Projects\\PE9.14\\PE9.14\\Source.cpp",
+              "RelativeDocumentMoniker": "PE9.14\\Source.cpp",
+              "ToolTip": "D:\\Visual Studio 2022\\Projects\\PE9.14\\PE9.14\\Source.cpp",
+              "RelativeToolTip": "PE9.14\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-19T17:40:06.557Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
